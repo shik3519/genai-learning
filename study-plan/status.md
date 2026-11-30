@@ -30,7 +30,7 @@
 ---
 
 ## Current week
-Week 1 (carried forward — 11th consecutive calendar week) — Phase 1 (Transformer Internals + Retrieval/RAG SOTA, in parallel). Week of Nov 23–29. Not advancing to Week 2: there is still no log entry for any week since Sept 13 — the most recent log remains `log/2026-09-13.md` (days 1-6 of week 1). With no entry to show otherwise, none of Week 1's deliverables can be assumed to have moved: nanoGPT `MultiHeadAttention`/`FeedForward` still not started, LeetCode Arrays & Hashing still not started, the Stage 1 retrieval experiment (BM25 + dual-encoder on SciFact) still not started, agentic-coding daily-driver setup still not done.
+Week 1 (carried forward — 12th consecutive calendar week) — Phase 1 (Transformer Internals + Retrieval/RAG SOTA, in parallel). Week of Nov 30–Dec 6. Not advancing to Week 2: there is still no log entry for any week since Sept 13 — the most recent log remains `log/2026-09-13.md` (days 1-6 of week 1). With no entry to show otherwise, none of Week 1's deliverables can be assumed to have moved: nanoGPT `MultiHeadAttention`/`FeedForward` still not started, LeetCode Arrays & Hashing still not started, the Stage 1 retrieval experiment (BM25 + dual-encoder on SciFact) still not started, agentic-coding daily-driver setup still not done.
 
 ## What I've completed
 - Secondary (reading): all of Clavié's "Stop Saying RAG Is Dead" series, P1 through P5 — full retrieval landscape, evals, reasoning-based retrieval, late-interaction, multi-representation
@@ -39,14 +39,14 @@ Week 1 (carried forward — 11th consecutive calendar week) — Phase 1 (Transfo
 - Nothing built/coded yet on any track (see the pattern note below)
 
 ## What I'm actively working on
-- **Eleventh consecutive weekly check-in (Sept 14, 21, 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, now Nov 23) finding zero new logged progress since `log/2026-09-13.md`** — ten full calendar weeks against one plan-week of logged work. Oct 5 onward called this a need for a direct scope/re-planning conversation, not another weekly nudge; that conversation still doesn't appear to have happened. Not re-stating the long-form version of this flag again this week — see the earlier entries in this section's history (or `log/`) for the full context. Pushed as a direct notification alongside this update rather than left to be found here.
+- **Twelfth consecutive weekly check-in (Sept 14, 21, 28, Oct 5, Oct 12, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, now Nov 30) finding zero new logged progress since `log/2026-09-13.md`** — eleven full calendar weeks against one plan-week of logged work. Oct 5 onward called this a need for a direct scope/re-planning conversation, not another weekly nudge; that conversation still doesn't appear to have happened. Not re-stating the long-form version of this flag again this week — see the earlier entries in this section's history (or `log/`) for the full context. Pushed as a direct notification alongside this update rather than left to be found here.
 - Priority if picking back up: Karpathy "Let's Build GPT" + implementing `MultiHeadAttention`/`FeedForward` from scratch (nanoGPT, P1) — still the single most-stalled, most-blocking item (everything else in Phase 1 assumes it). Hold off on any further new resources (including Raschka's book, Phase 2 material) until this lands.
 - Secondary: retrieval landscape reading is done (P1-P5) — next concrete step is Stage 1 of the comparison experiment (BM25 + dual-encoder on SciFact, see `projects/mini-rag-bot/notes.md`), not more reading.
 - Standing: LeetCode — Arrays & Hashing (5 problems), still not started.
 - Agentic Coding: daily-driver Claude Code workflow setup, still not started — meant to scaffold P1, not follow it, so pair it with the nanoGPT push rather than sequencing after.
 - ML System Design: not yet — starts week 5, no action needed.
-- **Research paper — drift continues:** still nominally inside its week 1-6 survey/lit-review milestone, but with zero logged plan-progress overall for eleven weeks running, the week 6-7 topic-lock milestone is now well past its original target with nothing locked. Not yet at the week 16-17 workshop-fallback decision point. Part of the same scope conversation above, not a separate concern.
-- **Logging gap, now spanning eleven full weeks:** no log entry exists for any week from Sept 14–20 through Nov 16–22. Worth logging even a "did nothing this week" entry going forward, since the load check and this weekly recommendation both depend on that data existing.
+- **Research paper — drift continues:** still nominally inside its week 1-6 survey/lit-review milestone, but with zero logged plan-progress overall for twelve weeks running, the week 6-7 topic-lock milestone is now well past its original target with nothing locked. Not yet at the week 16-17 workshop-fallback decision point. Part of the same scope conversation above, not a separate concern.
+- **Logging gap, now spanning twelve full weeks:** no log entry exists for any week from Sept 14–20 through Nov 23–29. Worth logging even a "did nothing this week" entry going forward, since the load check and this weekly recommendation both depend on that data existing.
 
 ## Where I'm stuck or fuzzy
 Nothing identified yet — haven't gotten deep enough into implementation on any track to know where the real sticking points are. That's exactly why the primary/hands-on work needs to happen next, not more reading.
@@ -79,7 +79,7 @@ Nothing identified yet — haven't gotten deep enough into implementation on any
 | Research paper (KDD, ~Feb 2027) | Topic not yet locked | — | |
 
 ## Load check
-Still no new log entry since `log/2026-09-13.md` (days 1-6 of week 1, ~4 hrs total, all reading/watching) — same single real data point as the last ten check-ins (`log/2026-05-07.md` remains an empty unused template, not a data point). Hours are not the concern here; if anything it's the opposite of overload — the risk is near-zero engagement, not too much, now eleven consecutive weeks running. Re-check once an entry covering the Sept 14–Nov 22 window lands.
+Still no new log entry since `log/2026-09-13.md` (days 1-6 of week 1, ~4 hrs total, all reading/watching) — same single real data point as the last eleven check-ins (`log/2026-05-07.md` remains an empty unused template, not a data point). Hours are not the concern here; if anything it's the opposite of overload — the risk is near-zero engagement, not too much, now twelve consecutive weeks running. Re-check once an entry covering the Sept 14–Nov 29 window lands.
 
 ## Recent logs
 - [2026-09-13](../log/2026-09-13.md)
