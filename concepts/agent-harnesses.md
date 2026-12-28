@@ -16,7 +16,7 @@ Two other examples from the same session:
 Model weights are the engine; the harness is the car built around it — transmission, steering, sensors, the driver's actual skill at using all of it. A better driver in a worse car can beat a mediocre driver in a great engine. This directly explains why "prompt engineering" and "agent scaffolding" get dismissed as unserious compared to model training, when the ARC-AGI evidence says the opposite: the harness can be the dominant factor.
 
 ## When it's used
-- **This is the theoretical anchor for the whole Agentic Coding track** (`study-plan/tracks/agentic-coding.md`) — the reason deliberately getting good at harness usage (Claude Code workflows, custom commands, subagents, MCP) is a real skill investment, not just convenience. If harness quality can be a 3x performance multiplier on the *same* model, then how well you use/configure your harness is directly comparable in leverage to model choice.
+- **This is the theoretical anchor for the whole Agentic Coding track** (`archive/2026-09-plan/study-plan/tracks/agentic-coding.md`) — the reason deliberately getting good at harness usage (Claude Code workflows, custom commands, subagents, MCP) is a real skill investment, not just convenience. If harness quality can be a 3x performance multiplier on the *same* model, then how well you use/configure your harness is directly comparable in leverage to model choice.
 - Worth revisiting when evaluating any agentic system (including your own P3 multi-agent pipeline) — the question "is this a model problem or a harness problem?" is often more actionable than it first appears.
 
 ## Related

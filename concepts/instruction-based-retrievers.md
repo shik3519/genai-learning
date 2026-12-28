@@ -23,5 +23,5 @@ Any retrieval task where relevance means more than topical similarity — style/
 ## Related
 - [[bright-benchmark]] — Rank1's primary evaluation benchmark, and the sharpest example of "relevance beyond topicality"
 - [[ranking-metrics-mrr-ndcg]], [[traditional-vs-rag-era-retrieval-eval]]
-- [Rank-K: Test-Time Reasoning for Listwise Reranking](https://arxiv.org/pdf/2505.14432) (May 2025) — a distinct, later paper in the same reasoning-reranking lineage as Rank1, already flagged in `tracks/research-paper.md`'s landscape scan
+- [Rank-K: Test-Time Reasoning for Listwise Reranking](https://arxiv.org/pdf/2505.14432) (May 2025) — a distinct, later paper in the same reasoning-reranking lineage as Rank1, already flagged in `archive/2026-09-plan/study-plan/tracks/research-paper.md`'s landscape scan
 - Source: Benjamin Clavié — [P3: Optimizing Retrieval with Reasoning Models](https://hamel.dev/notes/llm/rag/p3_reasoning.html)

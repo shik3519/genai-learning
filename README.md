@@ -1,20 +1,21 @@
 # GenAI Learning Log
 
-Personal learning log for GenAI, LLMs, and agents.
-
-## Structure
+**Start here:** [where I am and what's next](study-plan/status.md) · [the plan](study-plan/README.md)
 
 ```
-log/          — dated entries: what you studied, one insight, what's next
-concepts/     — evergreen notes on a topic (one file per concept)
-projects/     — one folder per project, notes + code together
-templates/    — starter files for log, concept, and project notes
-scratch.md    — quick capture: links, half-formed thoughts, todos
+study-plan/   the plan: four topics, plus status.md
+log/          dated session notes
+concepts/     one note per concept
+projects/     code and notes per project
+templates/    starters for logs, concepts and projects
+scratch.md    quick capture
+archive/      the old September 2026 plan
 ```
 
-## Workflow
+## A study session
 
-1. **During study**: dump links/thoughts into `scratch.md`. Zero friction.
-2. **After a session**: write 3-5 lines in `log/YYYY-MM-DD.md`.
-3. **Weekly (15 min)**: promote anything worth keeping from `scratch.md` into `concepts/` or `projects/`, clear the rest.
-4. **Weekly**: `git add -A && git commit -m "week of YYYY-MM-DD"`.
+Open Claude Code in this folder.
+
+1. Say **"start session"**: a short quiz on past sessions, then one thing to build.
+2. **Build it yourself.** Claude hints and reviews.
+3. Say **"end session"**: give three lines in your own words. Claude saves them, updates the status and commits.

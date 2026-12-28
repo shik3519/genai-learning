@@ -10,7 +10,7 @@ MTEB (Massive Text Embedding Benchmark) aggregates many tasks and datasets acros
 Like a GPA across very different classes: a model that aces the "easy," data-adjacent tasks and does just okay elsewhere can out-rank a model that's more consistently good across unfamiliar territory. For a production retrieval system, the real corpus almost never looks exactly like MTEB's common tasks — so the niche/out-of-domain subscore is the more honest predictor of how a model will actually perform on your data.
 
 ## When it's used
-- Choosing an embedding model for a domain-specific retrieval system (e.g. comparing E5 / BGE / OpenAI / Voyage for a specific corpus — see [[dual-encoder-retrieval]] once that note exists, and `study-plan/week-by-week.md` week 2)
+- Choosing an embedding model for a domain-specific retrieval system (e.g. comparing E5 / BGE / OpenAI / Voyage for a specific corpus — see [[dual-encoder-retrieval]] once that note exists, and `archive/2026-09-plan/study-plan/week-by-week.md` week 2)
 - Any time a benchmark aggregates diverse tasks into one score — "don't trust the average, check the tails" generalizes past MTEB
 
 ## Related

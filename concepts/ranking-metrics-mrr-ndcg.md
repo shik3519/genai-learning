@@ -24,7 +24,7 @@ MRR asks "how far did I have to scroll to find *an* answer?" — it's a single-a
 ## When it's used
 - **MRR:** good fit when there's typically one right answer (e.g. "find the one document that answers this question," QA-style retrieval)
 - **NDCG:** good fit for general ranked search/recommendation where multiple results can be relevant with different degrees of quality — this is what most retrieval benchmarks (including MTEB's retrieval tasks) actually report
-- Both predate LLM-based eval (RAGAS, LLM-as-judge) — they measure ranking quality directly from relevance judgments, not generation quality. Use them for the retrieval stage; use RAGAS/LLM-as-judge for the generation stage on top of retrieval. See `study-plan/topics/02-building-with-llms.md` and week 6's eval harness work.
+- Both predate LLM-based eval (RAGAS, LLM-as-judge) — they measure ranking quality directly from relevance judgments, not generation quality. Use them for the retrieval stage; use RAGAS/LLM-as-judge for the generation stage on top of retrieval. See `archive/2026-09-plan/study-plan/topics/02-building-with-llms.md` and week 6's eval harness work.
 
 ## Related
 - [[evaluating-embedding-models]] — MTEB reports NDCG for most of its retrieval tasks
