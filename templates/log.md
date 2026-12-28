@@ -2,8 +2,6 @@
 
 **Topic:**
 
-**What I built:**
+## What I did
 
-**What confused me:**
-
-**Question for next time:**
+## Notes

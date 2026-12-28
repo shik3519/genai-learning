@@ -15,8 +15,7 @@ You already know retrieval, so it is used inside the agent work, not studied sep
 
 ## How it works
 
-- One topic at a time, in 1-hour sessions. Days are flexible.
-- Each session should end with something made: code, a result, or a short explanation in your own words.
+- One topic at a time. How and when you study is open for now.
 - Move on when "done when" is true, not when a date arrives.
 - [`status.md`](status.md) says where you are and what to do next.
 - This plan is meant to change as you go. The old one is in [`archive/`](../archive/2026-09-plan/README.md).

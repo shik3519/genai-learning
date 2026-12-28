@@ -12,10 +12,4 @@ scratch.md    quick capture
 archive/      the old September 2026 plan
 ```
 
-## A study session
-
-Open Claude Code in this folder.
-
-1. Say **"start session"**: a short quiz on past sessions, then one thing to build.
-2. **Build it yourself.** Claude hints and reviews.
-3. Say **"end session"**: give three lines in your own words. Claude saves them, updates the status and commits.
+To record progress, tell Claude what you did and it will update the log and status.

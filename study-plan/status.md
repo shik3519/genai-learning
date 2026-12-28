@@ -4,7 +4,7 @@
 
 **Current topic:** 1. Transformers
 
-**Next session:** code the attention block from [Let's build GPT](https://youtu.be/kCc8FmEb1nY) yourself. If you can already write it from memory, tick it off and skip to [Agents and evals](2-agents-and-evals.md).
+**Next step:** code the attention block from [Let's build GPT](https://youtu.be/kCc8FmEb1nY) yourself. If you can already write it from memory, tick it off and skip to [Agents and evals](2-agents-and-evals.md).
 
 ## Progress
 
